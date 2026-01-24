@@ -12,11 +12,14 @@
     <section class="landing">
         <article>
             <h1>Gayer Grindr</h1>
-            <p> Here are your current dates: </p>
+            <p>Choose your language preference:</p>
+            <span class="lang"><a href = "./?lang=sv">Swedish</a></span>
+            <span class="lang"><a href = "./?lang=en">English</a></span>
             <?php include "../task1.php"; ?>
         </article>
         <article>
             <h2> Date countdown </h2>
+            <p> Here are your current dates: </p>
             <input type = "date">
             <?php include "../task2.php"; ?>
         </article>
