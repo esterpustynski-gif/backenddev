@@ -12,6 +12,3 @@ if (!isset($_COOKIE["first_visit"])) {
 print("<p>Today is $now</p>");
 print("<p>Your first visit was on $first_visit</p>");
 ?>
-<?php
-print($_SERVER['SERVER_ADDR']);
-?>

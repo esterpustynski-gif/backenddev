@@ -1,4 +1,5 @@
-<?php include 'handy_methods.php'; ?>
+
+<?php include "handy_methods.php"; ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,11 +9,16 @@
 </head>
 <body>
     <section class="landing">
-        <h1>Gayer Grindr</h1>
-        <p> Please select a language: </p>
-        <span class = "lang"><a href="./home">Swedish</a></span>
-        <span class = "lang"><a href="./home">English</a></span>
-        <?php include "task1.php"; ?>
+       <article>
+            <h1>Gayer Grindr</h1>
+            <p>Choose your language preference:</p>
+            <span class="lang"><a href = "?lang=sv">Swedish</a></span>
+            <span class="lang"><a href = "?lang=en">English</a></span>
+            <?php include "task1.php" ?>
+            <?php
+            print($_SERVER['SERVER_ADDR']);
+            ?>
+        </article>
     </section>
 </body>
 </html>

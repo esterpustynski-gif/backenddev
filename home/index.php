@@ -10,13 +10,7 @@
 </head>
 <body>
     <section class="landing">
-        <article>
-            <h1>Gayer Grindr</h1>
-            <p>Choose your language preference:</p>
-            <span class="lang"><a href = "./?lang=sv">Swedish</a></span>
-            <span class="lang"><a href = "./?lang=en">English</a></span>
-            <?php include "../task1.php"; ?>
-        </article>
+        <h1>Gayer Grindr</h1>
         <article>
             <h2> Date countdown </h2>
             <p> Here are your current dates: </p>

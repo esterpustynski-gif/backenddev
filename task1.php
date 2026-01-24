@@ -1,4 +1,3 @@
-
 <?php
 $cookie_name = "language";
 if (isset($_GET["lang"])) {
